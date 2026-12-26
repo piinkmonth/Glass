@@ -1,3 +1,8 @@
+> [!WARNING]
+> This is for the 14 inch M3 Max ONLY!
+> If you are looking for your own hardware, I advise you to check Aurora Silicon's page instead.
+
+
 <div align="center">
 
 <img src="docs/assets/glass-logo.png" alt="Glass — Aurora Silicon Windows Logo" width="112" />
